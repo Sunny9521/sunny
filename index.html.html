@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8">
+<title>Dr. Ethan Carter, MD, FACC | Liberty Heart & Wellness, New York</title>
+<meta name="claude:search" content="A 3D glassmorphism website for Liberty Heart & Wellness, a cardiology clinic in New York run by Dr. Ethan Carter. Visitors see an extruded rotating 3D heart, flip cards for specialties, a rotating 3D testimonial ring, insurance information and an appointment form. Midnight navy, ruby and gold; a US doctor or clinic landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#060a1f;--ice:#7ad7ff;--ruby:#ff3b5c;--gold:#f5c76b;--tx:#f1f4ff;--mut:#9ba5cc;--bd:rgba(150,190,255,.25);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:90px}*{box-sizing:border-box;margin:0}
+body{background:radial-gradient(800px 600px at 85% 0,#c81e4a44,transparent),radial-gradient(700px 600px at 0 40%,#1d4fd855,transparent),radial-gradient(600px 500px at 100% 90%,#a8801a33,transparent),var(--bg);color:var(--tx);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Helvetica,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.12;font-weight:700}
+a{color:inherit;text-decoration:none}:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+section{padding:90px 5vw;max-width:1200px;margin:auto}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:12px}.sub{color:var(--mut);max-width:580px;margin-bottom:44px}
+.glass{background:linear-gradient(145deg,#ffffff15,#ffffff05);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);border:1px solid var(--bd);border-radius:24px;box-shadow:0 24px 60px #0009,inset 0 1px 0 #ffffff30,inset 0 -20px 40px #ff3b5c0c}
+.btn{display:inline-block;padding:14px 26px;border-radius:16px;border:1px solid var(--ice);color:var(--tx);background:#7ad7ff10;cursor:pointer;font:700 15px "Segoe UI",sans-serif;box-shadow:0 0 20px #7ad7ff44,inset 0 0 14px #7ad7ff22;transition:.25s}
+.btn:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 0 40px #7ad7ffaa}
+.btn.main{background:linear-gradient(135deg,var(--ruby),#ff7a59 60%,var(--gold));border-color:transparent;color:#1a0510;box-shadow:0 10px 0 #7a1230,0 18px 40px #ff3b5c66}
+.btn.main:active{transform:translateY(6px);box-shadow:0 4px 0 #7a1230}
+nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);width:min(1180px,94vw);z-index:50;display:flex;align-items:center;justify-content:space-between;padding:10px 14px 10px 22px;border-radius:20px}
+.logo{font:700 19px Georgia,serif;color:var(--gold);white-space:nowrap}
+.links{display:flex;gap:18px;font-size:14px;color:var(--mut)}.links a:hover{color:var(--ice)}
+nav .btn{padding:10px 18px;font-size:14px;box-shadow:0 5px 0 #7a1230,0 10px 24px #ff3b5c55}
+.burger{display:none;background:none;border:0;color:var(--tx);font-size:26px;cursor:pointer}
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1.1fr;gap:30px;align-items:center;padding-top:120px}
+.hero h1{font-size:clamp(40px,6.2vw,74px);margin:8px 0 12px;background:linear-gradient(120deg,#fff 15%,var(--ice) 55%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{color:var(--gold);font-weight:700;margin-bottom:6px}.hero p{color:var(--mut);max-width:500px;margin-bottom:30px}
+.btns{display:flex;gap:16px;flex-wrap:wrap}
+.chips{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.chips div{padding:10px 16px;font-size:13px;color:var(--mut);border-radius:14px}.chips b{display:block;color:var(--ice);font-size:20px}
+.scene{perspective:1100px;height:580px;position:relative}
+.world{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .15s}.world>*{position:absolute}
+.disc{left:50%;top:52%;width:400px;height:400px;margin:-200px;border-radius:50%;background:conic-gradient(#1d4fd877,#ff3b5c66,#f5c76b55,#1d4fd877);box-shadow:0 0 100px #1d4fd877;transform:translateZ(-100px) rotateX(60deg);animation:spin 20s linear infinite}
+.disc:after{content:"";position:absolute;inset:16px;border-radius:50%;background:var(--bg);opacity:.85}
+@keyframes spin{to{rotate:360deg}}
+.doc{left:50%;top:10%;width:260px;margin-left:-170px;height:440px;transform:translateZ(40px);display:flex;align-items:flex-end;overflow:hidden;border-radius:30px 30px 0 0}.doc svg{width:100%}
+.heart{right:2%;top:6%;width:190px;height:180px;transform-style:preserve-3d;transform:translateZ(140px);animation:hr 7s linear infinite}
+@keyframes hr{to{transform:translateZ(140px) rotateY(360deg)}}
+.heart svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 6px #ff3b5c55)}
+.helix{left:2%;bottom:4%;width:0;height:300px;transform-style:preserve-3d;transform:translateZ(120px);animation:hx 9s linear infinite}
+@keyframes hx{to{transform:translateZ(120px) rotateY(360deg)}}
+.rung{position:absolute;left:-45px;width:90px;height:3px;transform-style:preserve-3d;background:linear-gradient(90deg,var(--ice),var(--ruby));border-radius:3px}
+.rung:before,.rung:after{content:"";position:absolute;top:-6px;width:14px;height:14px;border-radius:50%}
+.rung:before{left:-7px;background:radial-gradient(circle at 30% 30%,#fff,var(--ice) 45%,#1a5a9a)}.rung:after{right:-7px;background:radial-gradient(circle at 30% 30%,#fff,var(--gold) 45%,#a8601a)}
+.cube{width:60px;height:60px;transform-style:preserve-3d;animation:cb 12s linear infinite}
+.cube i{position:absolute;inset:0;border:1px solid #ffd98baa;background:#f5c76b1c;display:grid;place-items:center;font-size:22px;font-style:normal}
+.cube i:nth-child(1){transform:translateZ(30px)}.cube i:nth-child(2){transform:rotateY(90deg) translateZ(30px)}.cube i:nth-child(3){transform:rotateY(180deg) translateZ(30px)}.cube i:nth-child(4){transform:rotateY(-90deg) translateZ(30px)}.cube i:nth-child(5){transform:rotateX(90deg) translateZ(30px)}.cube i:nth-child(6){transform:rotateX(-90deg) translateZ(30px)}
+@keyframes cb{to{transform:rotateX(360deg) rotateY(720deg)}}
+.c1{left:4%;top:8%;transform:translateZ(160px)}.c2{right:8%;bottom:20%;transform:translateZ(100px)}
+.pill{padding:10px 16px;border-radius:16px;font-size:13px;white-space:nowrap}.p1{right:0;top:42%;transform:translateZ(200px)}.p2{left:30%;bottom:0;transform:translateZ(170px)}.pill b{color:var(--ice)}
+.ecg{width:100%;height:34px}.ecg path{stroke:var(--ruby);stroke-width:3;fill:none;stroke-dasharray:300;stroke-dashoffset:300;animation:ecg 2.6s linear infinite;filter:drop-shadow(0 0 4px var(--ruby))}
+@keyframes ecg{60%{stroke-dashoffset:0}100%{stroke-dashoffset:-300}}
+.ins{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;padding:22px;margin:0 5vw;border-radius:22px;max-width:1100px;margin-inline:auto;color:var(--mut);font-size:14px}
+.ins span{padding:8px 16px;border-radius:12px;background:#ffffff0c;border:1px solid var(--bd);color:var(--tx);font-weight:600}
+.about{display:grid;grid-template-columns:320px 1fr;gap:40px;padding:34px}
+.photo{aspect-ratio:4/5;border-radius:20px;background:linear-gradient(160deg,#1d2f8a,#080f2e);overflow:hidden;border:1px solid var(--bd)}.photo svg{width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:22px 0}
+.facts div{padding:14px 16px;border-radius:16px;background:#ffffff09;border:1px solid var(--bd);font-size:14px}.facts b{display:block;color:var(--gold);font-size:13px;margin-bottom:2px}.about p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;perspective:1000px}
+.card{padding:28px;position:relative;transform-style:preserve-3d;transition:transform .15s,border-color .3s,box-shadow .3s}
+.card:hover{border-color:var(--ice);box-shadow:0 30px 70px #000a,0 0 40px #7ad7ff33}
+.card .ic{width:62px;height:62px;margin-bottom:18px;border-radius:18px;display:grid;place-items:center;font-size:28px;background:linear-gradient(135deg,#7ad7ff33,#ff3b5c44);border:1px solid var(--bd);transform:translateZ(40px);box-shadow:0 14px 24px #0007}
+.card h3{font-size:22px;margin-bottom:8px;transform:translateZ(22px)}.card p{color:var(--mut);font-size:15px}
+.card a{display:inline-block;margin-top:16px;color:var(--ice);font-weight:700;font-size:14px}
+.flip{height:250px;perspective:900px;cursor:pointer;background:none;border:0;color:inherit;font:inherit;text-align:left}
+.flip>div{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.3,.5,1)}
+.flip:hover>div,.flip:focus-visible>div,.flip.on>div{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;padding:28px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.face.back{transform:rotateY(180deg);background:linear-gradient(145deg,#ff3b5c33,#1d4fd844);border:1px solid var(--gold)}
+.face .ic{font-size:44px;margin-bottom:14px;filter:drop-shadow(0 10px 10px #000a)}.face h3{font-size:22px;margin-bottom:8px}.face p{color:var(--mut);font-size:15px}.face small{color:var(--gold);margin-top:10px}
+.fac{aspect-ratio:4/3;display:flex;align-items:flex-end;padding:0;overflow:hidden}
+.fac:before{content:"";position:absolute;inset:0;background:var(--g)}.fac:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,#04061aee)}
+.fac>div{position:relative;z-index:1;padding:20px}.fac p{font-size:13px;color:var(--mut)}.fac .em{position:absolute;top:14px;left:18px;font-size:40px;z-index:1;transform:translateZ(50px)}
+.rw{perspective:1200px;height:290px;display:grid;place-items:center;overflow:visible}
+.ring{width:min(300px,78vw);height:230px;position:relative;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.3,1.1,.4,1)}
+.ring .quote{position:absolute;inset:0;padding:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.quote p{font-style:italic;margin-bottom:14px;font-size:15px}.stars{color:var(--gold);letter-spacing:2px;margin-bottom:6px}
+.who{display:flex;gap:12px;align-items:center;font-size:14px;color:var(--mut)}.av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--ice),var(--ruby));display:grid;place-items:center;color:#10061a;font-weight:700}
+.nav3{display:flex;gap:14px;justify-content:center;margin-top:20px}.nav3 button{padding:10px 20px}
+form{padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:900px}
+label{display:grid;gap:6px;font-size:14px;color:var(--mut)}label.full,form .full{grid-column:1/-1}
+input,select,textarea{width:100%;padding:13px 15px;border-radius:14px;border:1px solid var(--bd);background:#04061aaa;color:var(--tx);font:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--ice);box-shadow:0 0 18px #7ad7ff55}
+.err{color:#ff9aa8;font-size:13px;min-height:1em}.note{font-size:13px;color:var(--mut)}.note b{color:var(--ruby)}
+#ok{display:none;padding:40px;text-align:center;max-width:900px;border-color:var(--gold)}
+#ok .tick{width:72px;height:72px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font-size:34px;background:linear-gradient(135deg,var(--ice),var(--gold));color:#10061a;animation:pop .6s}
+@keyframes pop{from{transform:scale(.2) rotateY(180deg);opacity:0}}
+.big{width:100%;padding:18px;font-size:17px}
+footer{text-align:center;color:var(--mut);padding:40px 5vw;font-size:13px;border-top:1px solid var(--bd)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.scene{height:500px;transform:scale(.85)}.about{grid-template-columns:1fr}.photo{max-width:280px}
+.burger{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;padding:20px;border-radius:20px;background:#0a0f2cf5;border:1px solid var(--bd)}.links.open{display:flex}nav>.btn{display:none}form{grid-template-columns:1fr;padding:22px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<nav class="glass"><a href="#home" class="logo">Liberty Heart</a>
+<button class="burger" aria-label="Open menu" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+<div class="links" onclick="this.classList.remove('open')"><a href="#home">Home</a><a href="#about">About Doctor</a><a href="#specialties">Specialties</a><a href="#treatments">Treatments</a><a href="#facilities">Facilities</a><a href="#gallery">Gallery</a><a href="#testimonials">Testimonials</a><a href="#contact">Contact</a></div>
+<a href="#book" class="btn main">Book appointment</a></nav>
+
+<section class="hero" id="home"><div>
+<div class="role">Board-Certified Cardiologist · MD, FACC</div>
+<h1>Dr. Ethan Carter</h1>
+<p>Liberty Heart &amp; Wellness, Manhattan. 15 years of caring for New York hearts, with clear answers, same-week appointments and treatment plans built around your life.</p>
+<div class="btns"><a class="btn main" href="#book">Book an appointment</a><a class="btn" href="#treatments">Explore services</a></div>
+<div class="chips"><div class="glass"><b>15+</b>years in practice</div><div class="glass"><b>25k+</b>patients treated</div><div class="glass"><b>4.9★</b>patient rating</div></div></div>
+<div class="scene"><div class="world" id="world">
+<div class="disc"></div>
+<div class="glass doc"><svg viewBox="0 0 200 330" aria-label="Doctor portrait placeholder"><circle cx="100" cy="100" r="42" fill="#e6bd9d"/><path d="M58 96c0-34 24-50 44-48 22 3 40 18 40 48-9-16-20-25-42-25s-33 9-42 25z" fill="#3a2a1c"/><path d="M0 330c0-70 40-112 100-112s100 42 100 112z" fill="#f4f6ff"/><path d="M82 220l18 60 18-60" fill="#7ad7ff"/><path d="M52 236c-10 40 12 58 42 58" stroke="#ff3b5c" stroke-width="6" fill="none"/><circle cx="98" cy="296" r="9" fill="#f5c76b"/></svg></div>
+<div class="heart" id="heart"></div>
+<div class="helix" id="helix"></div>
+<div class="cube c1"><i>🩺</i><i>✚</i><i>🩺</i><i>✚</i><i>💊</i><i>💊</i></div>
+<div class="cube c2"><i>★</i><i>✚</i><i>★</i><i>✚</i><i>🫀</i><i>🫀</i></div>
+<div class="glass pill p1"><b>Heart rate</b> 72 bpm<svg class="ecg" viewBox="0 0 160 34"><path d="M0 20h50l6-14 8 28 6-22 5 8h85"/></svg></div>
+<div class="glass pill p2"><b>Next available</b> Tomorrow, 9:30 AM</div>
+</div></div></section>
+
+<div class="glass ins"><span style="background:none;border:0;color:var(--mut);font-weight:400">In-network with</span><span>Aetna</span><span>Cigna</span><span>UnitedHealthcare</span><span>Blue Cross Blue Shield</span><span>Medicare</span></div>
+
+<section id="about"><h2>About the doctor</h2><p class="sub">Sample details. Replace with the real doctor's information.</p>
+<div class="glass about"><div class="photo"><svg viewBox="0 0 200 250"><circle cx="100" cy="95" r="38" fill="#dcb08f"/><path d="M62 90c0-30 22-44 40-42 20 2 36 16 36 42-8-14-18-22-38-22s-30 8-38 22z" fill="#3a2a1c"/><path d="M10 250c0-60 38-95 90-95s90 35 90 95z" fill="#f4f6ff"/><path d="M84 158l16 50 16-50" fill="#7ad7ff"/></svg></div>
+<div><h3 style="font-size:32px">Ethan Carter, MD, FACC</h3><div class="role" style="margin-top:6px">Interventional &amp; Preventive Cardiology</div>
+<div class="facts"><div><b>Education</b>MD, Johns Hopkins School of Medicine</div><div><b>Residency &amp; Fellowship</b>Internal Medicine, Mass General; Cardiology, Mayo Clinic</div><div><b>Board Certification</b>ABIM: Cardiovascular Disease; Fellow, American College of Cardiology</div><div><b>License &amp; NPI</b>New York State Medical License #123456; NPI 1234567890</div><div><b>Hospital Affiliation</b>NewYork-Presbyterian, attending cardiologist</div><div><b>Achievements</b>Top Doctor NYC 2022–2025; 40+ peer-reviewed publications</div></div>
+<p>I believe good care starts with listening. Every visit includes time to review your results, explain your options in plain English, and agree on a plan you feel good about.</p></div></div></section>
+
+<section id="specialties"><h2>Medical specialties</h2><p class="sub">Tap or hover a card to flip it. Rename these to match the doctor's specialty.</p><div class="grid" id="spec"></div></section>
+<section id="treatments"><h2>Our medical services</h2><p class="sub">From your first visit to long-term follow-up, all in one place.</p><div class="grid" id="serv"></div></section>
+<section><h2>Why choose us</h2><p class="sub">Unhurried visits, clear answers, easy access.</p><div class="grid" id="why"></div></section>
+<section id="facilities"><h2>Clinic facilities</h2><p class="sub">Replace these panels with photos of the clinic.</p><div class="grid" id="fac"></div></section>
+<section id="gallery" style="padding-top:0"><div class="grid" id="gal"></div></section>
+
+<section id="book"><h2>Book an appointment</h2><p class="sub">Choose a time that works for you. Our team will confirm by phone or email.</p>
+<form class="glass" id="f" novalidate>
+<label>Full name<input name="name" required autocomplete="name"><span class="err"></span></label>
+<label>Mobile number<input name="phone" type="tel" placeholder="(212) 555-0123" required autocomplete="tel"><span class="err"></span></label>
+<label>Email address<input name="email" type="email" required autocomplete="email"><span class="err"></span></label>
+<label>Department<select name="dept" required><option value="">Select department</option><option>General Cardiology Consultation</option><option>Preventive Healthcare</option><option>Diagnosis &amp; Treatment</option><option>Heart Health Checkup</option><option>Specialist Consultation</option></select><span class="err"></span></label>
+<label>Preferred date<input name="date" type="date" required><span class="err"></span></label>
+<label>Preferred time (Eastern Time)<select name="time" required><option value="">Select time</option><option>9:00 AM</option><option>10:30 AM</option><option>12:00 PM</option><option>2:00 PM</option><option>3:30 PM</option><option>5:00 PM</option></select><span class="err"></span></label>
+<label>Insurance provider<select name="ins"><option>Aetna</option><option>Cigna</option><option>UnitedHealthcare</option><option>Blue Cross Blue Shield</option><option>Medicare</option><option>Self-pay</option><option>Other</option></select></label>
+<label>Reason for visit<input name="reason"></label>
+<p class="full note">Do not include sensitive health details here. If this is a medical emergency, <b>call 911</b>.</p>
+<div class="full"><button class="btn main big" type="submit">Confirm appointment</button></div></form>
+<div class="glass" id="ok" role="status"><div class="tick">✓</div><h3 style="font-size:28px;margin-bottom:8px">Appointment requested</h3><p id="okmsg" style="color:var(--mut);margin-bottom:22px"></p><button class="btn" id="again">Book another</button></div></section>
+
+<section id="testimonials"><h2>Patient testimonials</h2><p class="sub">Sample reviews. Replace with real feedback shared with patient consent.</p>
+<div class="rw"><div class="ring" id="ring"></div></div>
+<div class="nav3"><button class="btn" id="prev" aria-label="Previous review">‹ Prev</button><button class="btn" id="next" aria-label="Next review">Next ›</button></div></section>
+
+<section id="contact"><h2>Contact</h2><div class="grid">
+<div class="glass card"><h3>Visit</h3><p>Liberty Heart &amp; Wellness<br>245 Park Avenue, Suite 1200<br>New York, NY 10167</p></div>
+<div class="glass card"><h3>Call</h3><p>(212) 555-0147<br>care@libertyheartny.com</p></div>
+<div class="glass card"><h3>Hours</h3><p>Mon–Fri: 8:30 AM – 5:30 PM ET<br>Sat: 9 AM – 1 PM<br>Emergency: call 911</p></div></div></section>
+<footer>© 2026 Liberty Heart &amp; Wellness, PLLC. Sample website for demonstration. This site does not provide medical advice. HIPAA Notice of Privacy Practices available on request.</footer>
+
+<script>
+const D={
+spec:[["🫀","General Consultation","Complete evaluation of chest pain, palpitations and everyday heart concerns."],["🛡️","Preventive Healthcare","Risk screening, cholesterol and blood pressure plans to prevent problems early."],["🔬","Diagnosis & Treatment","Accurate diagnosis using ECG, echo and stress testing, with a clear plan."],["💙","Patient Care","Follow-ups and recovery support after every visit or procedure."],["📋","Health Checkups","Full heart health panels with results explained in plain English."],["👨‍⚕️","Specialist Consultation","Second opinions and complex or long-term cardiac conditions."]],
+serv:[["🏥","Office Consultation","Unhurried one-on-one visits with time for your questions."],["📈","ECG, Echo & Stress Test","Cardiac testing on site, results the same day."],["💊","Treatment & Prescriptions","Evidence-based therapy with e-prescribing to your pharmacy."],["❤️","Blood Pressure & Cholesterol","Ongoing monitoring and medication management."],["📱","Telehealth Visits","Secure video visits for follow-ups from home."],["🚑","Urgent Care Guidance","Same-week urgent slots, and clear next steps when it can't wait."]],
+why:[["🎓","Board-Certified Doctor","ABIM certified, fellowship-trained cardiologist."],["🤝","Personalized Care","A plan built around your history and goals."],["🏢","Modern Facilities","Park Avenue clinic with on-site diagnostics."],["📅","Easy Online Booking","Book in under a minute, no phone tag."],["💬","Clear Communication","Plain English, no rushed visits."],["🌿","Patient-Focused","Your comfort and recovery come first."]],
+fac:[["Reception & Lounge","Calm, comfortable waiting area","linear-gradient(135deg,#2a45c9,#080f2e)","🛋️"],["Exam Rooms","Private and fully equipped","linear-gradient(135deg,#c81e4a,#080f2e)","🩺"],["Cardiac Diagnostics","ECG, echo and stress testing","linear-gradient(135deg,#a8801a,#080f2e)","📈"],["Check-in Kiosk","Fast, paperless intake","linear-gradient(135deg,#2a6fc9,#080f2e)","📱"]],
+gal:[["Clinic exterior","","linear-gradient(135deg,#1d2f8a,#060a1f)","🏙️"],["Treatment room","","linear-gradient(135deg,#8a1a3a,#060a1f)","🛏️"],["Our care team","","linear-gradient(135deg,#8a6a1f,#060a1f)","👩‍⚕️"]],
+tst:[["R","Robert S., Brooklyn","Dr. Carter explained every result patiently. First time a cardiologist made it all make sense."],["M","Maria L., Queens","Booking was easy, the office is spotless and I was seen right on time."],["J","James K., Manhattan","My whole family sees Dr. Carter. Honest, kind and always available for follow-ups."]]};
+const $=s=>document.querySelector(s),fill=(id,a,fn)=>$(id).innerHTML=a.map(fn).join("");
+const card=([i,t,d],l)=>`<div class="glass card"><div class="ic">${i}</div><h3>${t}</h3><p>${d}</p>${l?'<a href="#book">Learn more</a>':''}</div>`;
+fill("#spec",D.spec,([i,t,d])=>`<button class="flip" aria-label="${t}"><div><span class="face glass"><span class="ic">${i}</span><h3>${t}</h3><small>Tap to flip</small></span><span class="face back"><h3>${t}</h3><p>${d}</p><a href="#book" style="color:var(--gold);margin-top:12px;font-weight:700">Book this →</a></span></div></button>`);
+document.querySelectorAll(".flip").forEach(b=>b.addEventListener("click",()=>b.classList.toggle("on")));
+fill("#serv",D.serv,x=>card(x,1));fill("#why",D.why,x=>card(x));
+fill("#fac",D.fac,([t,d,g,e])=>`<div class="glass card fac" style="--g:${g}"><span class="em">${e}</span><div><h3>${t}</h3><p>${d}</p></div></div>`);
+fill("#gal",D.gal,([t,d,g,e])=>`<div class="glass card fac" style="--g:${g}"><span class="em">${e}</span><div><h3>${t}</h3></div></div>`);
+// 3D testimonial ring
+const n=D.tst.length,ring=$("#ring");let cur=0;
+const rad=()=>Math.round((ring.offsetWidth/2)/Math.tan(Math.PI/n))+20;
+ring.innerHTML=D.tst.map(([a,nm,q],i)=>`<div class="glass quote" data-i="${i}"><div class="stars">★★★★★</div><p>“${q}”</p><div class="who"><span class="av">${a}</span>${nm}</div></div>`).join("");
+function place(){const r=rad();ring.querySelectorAll(".quote").forEach((e,i)=>e.style.transform=`rotateY(${i*360/n}deg) translateZ(${r}px)`);ring.style.transform=`translateZ(${-r}px) rotateY(${-cur*360/n}deg)`}
+place();addEventListener("resize",place);$("#next").onclick=()=>{cur++;place()};$("#prev").onclick=()=>{cur--;place()};setInterval(()=>{if(!matchMedia("(prefers-reduced-motion:reduce)").matches){cur++;place()}},6000);
+// extruded 3D heart
+const hp="M50 88C14 62 4 40 4 26A22 22 0 0 1 50 18a22 22 0 0 1 46 8c0 14-10 36-46 62z";let hs="";
+for(let i=0;i<16;i++){const z=(i-8)*4,l=45+i*2.2;hs+=`<svg viewBox="0 0 100 100" style="transform:translateZ(${z}px)"><path d="${hp}" fill="hsl(348 90% ${l}%)" stroke="#ffd0d8" stroke-width=".6" stroke-opacity=".35"/></svg>`}
+$("#heart").innerHTML=hs;
+// 3D DNA helix
+let h="";for(let i=0;i<14;i++)h+=`<div class="rung" style="top:${i*22}px;transform:rotateY(${i*28}deg)"></div>`;$("#helix").innerHTML=h;
+// hero parallax + card tilt
+const sc=document.querySelector(".scene"),w=$("#world");
+sc.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const r=sc.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;w.style.transform=`rotateY(${x*24}deg) rotateX(${-y*18}deg)`});
+sc.addEventListener("pointerleave",()=>w.style.transform="");
+document.querySelectorAll(".card").forEach(c=>{c.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(800px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-5px)`});c.addEventListener("pointerleave",()=>c.style.transform="")});
+// booking
+const f=$("#f");f.date.min=new Date().toISOString().split("T")[0];
+const R={name:v=>v.trim().length>1||"Enter your full name.",phone:v=>v.replace(/\D/g,"").replace(/^1/,"").length===10||"Enter a 10-digit US mobile number.",email:v=>/^\S+@\S+\.\S+$/.test(v)||"Enter a valid email address.",dept:v=>!!v||"Select a department.",date:v=>!!v||"Pick a date.",time:v=>!!v||"Select a time."};
+f.addEventListener("submit",e=>{e.preventDefault();let ok=true;
+for(const k in R){const m=R[k](f[k].value);f[k].parentNode.querySelector(".err").textContent=m===true?"":m;if(m!==true)ok=false}
+if(!ok)return;const rec=Object.fromEntries(new FormData(f));rec.id="APT-"+Date.now().toString(36).toUpperCase();
+try{const l=JSON.parse(localStorage.getItem("appointments")||"[]");l.push(rec);localStorage.setItem("appointments",JSON.stringify(l))}catch(_){}
+const d=new Date(rec.date+"T12:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+$("#okmsg").textContent=`Thank you, ${rec.name}. We received your request for ${rec.dept} on ${d} at ${rec.time} ET. Reference ${rec.id}. Our team will confirm by phone or email.`;
+f.style.display="none";$("#ok").style.display="block";$("#ok").scrollIntoView({behavior:"smooth",block:"center"})});
+$("#again").onclick=()=>{f.reset();f.style.display="grid";$("#ok").style.display="none"};
+</script></body></html>
